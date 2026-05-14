@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshita's Bakery & Snacks</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for a Pinterest/Modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Akshita's Aashiyana</div>
+            <div class="cart-icon" onclick="toggleCart()">
+                🛒 <span id="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Deliciously Homemade</h1>
+        <p>Freshly baked treats and hot snacks delivered to your doorstep.</p>
+    </section>
+
+    <!-- Menu Section -->
+    <main class="container">
+        <h2 class="section-title">Our Menu</h2>
+        <div id="menu" class="product-grid">
+            <!-- Products will be injected here by script.js -->
+        </div>
+    </main>
+
+    <!-- Review Section -->
+    <section class="reviews-container">
+        <h2 class="section-title">Customer Reviews</h2>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"The Aloo Paratha with green chutney is just like home! Perfect spice level."</p>
+                <h4>- Riya S.</h4>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Best Chocolate Truffle I've had. It was so moist and rich. Highly recommended!"</p>
+                <h4>- Aman Verma</h4>
+            </div>
+
+           <!-- Review Section -->
+<section class="reviews-container">
+    <h2 class="section-title">Customer Reviews</h2>
+    
+    <!-- Form to Add New Review -->
+    <div class="add-review-box">
+        <h3>Leave a Review</h3>
+        <input type="text" id="reviewer-name" placeholder="Your Name">
+        <select id="review-rating">
+            <option value="5">⭐⭐⭐⭐⭐ (Excellent)</option>
+            <option value="4">⭐⭐⭐⭐ (Good)</option>
+            <option value="3">⭐⭐⭐ (Average)</option>
+            <option value="2">⭐⭐ (Poor)</option>
+            <option value="1">⭐ (Bad)</option>
+        </select>
+        <textarea id="review-text" placeholder="Share your experience..."></textarea>
+        <button class="submit-review-btn" onclick="addReview()">Submit Review</button>
+    </div>
+
+    <!-- The area where reviews are displayed -->
+    <div id="reviews-display" class="reviews-grid">
+        <!-- Default reviews stay here -->
+        <div class="review-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"The Aloo Paratha with green chutney is just like home! Perfect spice level."</p>
+            <h4>- Riya S.</h4>
+        </div>
+    </div>
+</section>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="close-btn" onclick="toggleCart()">✕</button>
+        </div>
+        <div id="cart-items">
+            <!-- Selected items appear here -->
+        </div>
+        <div class="cart-footer">
+            <div class="total">Total: ₹<span id="total-price">0</span></div>
+            <button class="whatsapp-btn" onclick="sendWhatsApp()">Order via WhatsApp</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Akshita's Bakery. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript Link -->
+    <script src="script.js"></script>
+</body>
+</html>

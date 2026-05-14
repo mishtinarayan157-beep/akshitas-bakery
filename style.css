@@ -1,0 +1,150 @@
+.category-tag {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    background: #eee;
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 20px;
+    margin-bottom: 5px;
+    color: #888;
+}
+
+.cart-item-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+.add-review-box {
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.add-review-box input, .add-review-box select, .add-review-box textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+.add-review-box textarea {
+    height: 80px;
+    resize: none;
+}
+
+.submit-review-btn {
+    background-color: #4a2c2a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: 600;
+}
+
+.submit-review-btn:hover {
+    background-color: #6d413e;
+}
+/* General Aesthetic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Aesthetic Background: A mix of warm cream and a soft grain texture */
+    background-color: #fdfaf5; 
+    background-image: url("https://www.transparenttextures.com/patterns/linen.png");
+    font-family: 'Poppins', sans-serif;
+    color: #4a2c2a; /* Deep cocoa for better readability */
+    line-height: 1.6;
+}
+
+/* Pinterest-Style Navbar */
+header {
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px); /* Modern frosted glass effect */
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #eee5d8;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-style: italic;
+    color: #8d6e63;
+}
+
+/* Hero Section with a soft glow */
+.hero {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(to bottom, #f7ede2, #fdfaf5);
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* Product Cards Aesthetic */
+.product-card {
+    background: #ffffff;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 15px;
+    box-shadow: 0 10px 20px rgba(141, 110, 99, 0.1); /* Soft brown shadow */
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px; /* Rounded images like Pinterest */
+}
+
+/* Review Section Styling */
+.reviews-container {
+    padding: 60px 10%;
+    background-color: #f7ede2; /* Slightly darker warm tone */
+    border-radius: 50px 50px 0 0; /* Elegant curved transition */
+}
+
+.add-review-box {
+    background: #ffffff;
+    border: 1px solid #e7d8c9;
+    border-radius: 20px;
+}
+
+/* Buttons */
+.add-btn, .submit-review-btn, .whatsapp-btn {
+    background-color: #b08968; /* Soft terracotta brown */
+    color: white;
+    border-radius: 25px;
+    transition: background 0.3s;
+}
+
+.add-btn:hover, .submit-review-btn:hover {
+    background-color: #7f5539;
+}
